@@ -39,7 +39,8 @@
 
 ## Matrices de Transformación
 
-![WhatsApp Image 2026-03-02 at 20 38 03](https://github.com/user-attachments/assets/d3fc1ceb-f78d-4cc1-bc60-d43ad8039527)
+![WhatsApp Image 2026-03-02 at 21 23 56](https://github.com/user-attachments/assets/c8db8400-d5fb-4da4-92fe-4f9228c2172e)
+
 
 ![WhatsApp Image 2026-03-02 at 20 39 01](https://github.com/user-attachments/assets/90cd60dc-7889-4b3a-81f8-e7a767f9d064)
 
